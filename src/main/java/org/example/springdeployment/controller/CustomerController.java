@@ -3,7 +3,6 @@ package org.example.springdeployment.controller;
 import lombok.RequiredArgsConstructor;
 import org.example.springdeployment.entity.Customer;
 import org.example.springdeployment.service.CustomerService;
-
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
@@ -15,8 +14,6 @@ import java.util.List;
 public class CustomerController {
     // Assuming you have a CustomerService injected
      private final CustomerService customerService;
-
-
 
      @GetMapping
      public ResponseEntity<List<Customer>> getAllCustomers() {
