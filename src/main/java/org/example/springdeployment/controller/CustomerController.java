@@ -3,7 +3,7 @@ package org.example.springdeployment.controller;
 import lombok.RequiredArgsConstructor;
 import org.example.springdeployment.entity.Customer;
 import org.example.springdeployment.service.CustomerService;
-import org.springframework.beans.factory.annotation.Autowired;
+
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
